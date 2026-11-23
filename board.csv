@@ -65,6 +65,7 @@ BID, Product name     , MCU                     , Flash, PSRAM
 155, stamps3mini      , ESP32-S3-PICO-1-N8R8    , 8MB  , 8MB Octal
 156, stampp4x         , ESP32-P4NRW32X          , 16MB , 32MB Octal
 157, stamp4x-hub      , ESP32-P4NRW32X          , 16MB , 32MB Octal
+158, unit-poep4x      , ESP32-P4NRW32X          , 16MB , 32MB Octal
 192, atom-display     , Gowin GW1NR-9C          ,      ,
 193, unit-lcd         , ST7789V2                ,      ,
 194, unit-oled        , SH1107                  ,      ,
